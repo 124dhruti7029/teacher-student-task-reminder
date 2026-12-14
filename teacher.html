@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Teacher Dashboard</h1>
+        <p>Assign a new task to your student.</p>
+
+        <form id="taskForm">
+
+            <label for="title">Task Title:</label>
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter task title"
+                required
+            >
+
+            <label for="description">Task Description:</label>
+            <textarea
+                id="description"
+                placeholder="Enter task description"
+                rows="5"
+                required
+            ></textarea>
+
+            <label for="student">Assign To:</label>
+            <select id="student" required>
+                <option value="">Select Student</option>
+                <option value="Priya">Priya</option>
+                <option value="Aarav">Aarav</option>
+            </select>
+
+            <label for="deadline">Deadline:</label>
+            <input type="date" id="deadline" required>
+
+            <button type="submit" class="btn">
+                Assign Task
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <a href="index.html" class="back-link">Back to Home</a>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

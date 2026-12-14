@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Dashboard</h1>
+
+        <h3 id="welcomeMessage">Welcome, Student!</h3>
+
+        <h2>My Tasks</h2>
+
+        <div id="taskList">
+            Loading tasks...
+        </div>
+
+        <a href="index.html" class="back-link">Back to Home</a>
+
+    </div>
+
+    <!-- Notification Popup -->
+    <div id="popup" class="popup">
+
+        <div class="popup-content">
+
+            <h2>🔔 New Task Assigned!</h2>
+
+            <p id="popupMessage">
+                Your teacher has assigned you a new task.
+            </p>
+
+            <button id="viewTask" class="btn">
+                View Task
+            </button>
+
+            <button id="closePopup" class="close-btn">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
